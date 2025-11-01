@@ -1,0 +1,10 @@
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background:#f2f5fa;
+  color:#111;
+}
+a{color:#0b5fff; text-decoration:none}
+.container{width:90%;max-width:900px;margin:40px auto}
+button{cursor:pointer}

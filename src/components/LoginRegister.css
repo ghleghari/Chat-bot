@@ -1,0 +1,15 @@
+.auth-container{
+  max-width:420px;
+  margin:80px auto;
+  padding:26px;
+  background:#fff;
+  border-radius:10px;
+  box-shadow:0 8px 30px rgba(0,0,0,0.06);
+  text-align:center;
+}
+.auth-container h1{margin-bottom:12px;color:#111}
+.auth-form{display:flex;flex-direction:column;gap:12px}
+.auth-form input{padding:10px;border-radius:8px;border:1px solid #ddd}
+.auth-form button{padding:10px;border-radius:8px;border:none;background:#0b5fff;color:#fff}
+.switch{color:#0b5fff;cursor:pointer;margin-top:10px}
+.msg{color:#e11; margin-top:10px}

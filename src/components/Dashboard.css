@@ -1,0 +1,5 @@
+.dashboard-container{max-width:800px;margin:60px auto;padding:26px;background:#fff;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,0.06);text-align:center}
+.dashboard-container h1{margin-bottom:8px}
+.dashboard-container nav{display:flex;justify-content:center;gap:16px;margin-top:18px}
+.dashboard-container a{padding:8px 14px;border:1px solid #0b5fff;color:#0b5fff;border-radius:8px}
+.dashboard-container a:hover{background:#0b5fff;color:#fff}
